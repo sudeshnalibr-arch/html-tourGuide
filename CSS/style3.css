@@ -1,0 +1,502 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+section,
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+section{
+    padding: 50px 0;
+}
+.container{
+    max-width:1400px ;
+    padding: 0 15px;
+    margin:0 auto;
+    width: 100%;
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{ 
+    
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+h2{
+    font-size: 45px;
+    color: rgb(240, 144, 26);
+}
+/* ==================================end of common class================================= */
+/* ======================================navbar====================================================== */
+
+header .navbar{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(205, 79, 79);
+    /* background: linear-gradient(rgba(206, 122, 122, 0.973),rgba(200,205,211,0.3)); */
+    top: 0;
+    /* color: rgb(238, 80, 12); */
+    transition: all 0.5s ease;
+    z-index: 100;
+    position: fixed;
+    
+}
+header .navbar .container{
+   width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .navbar .container .logo{
+    height: 100px;
+    width: 80px;
+    
+}
+header .navbar .container .logo img{
+    width: 100%;
+    
+}
+header .navbar .container .nav-menu ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 210px;  
+    
+}
+.navbar .container .search .ico-bar{
+    display: none;
+}
+header .navbar .container ul li{
+    margin: 0 18px;
+    position: relative;
+}
+header .navbar .container ul li a{
+    color: rgba(239, 233, 233, 0.958);
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+header .navbar .container ul li a:hover{
+    color: rgb(113, 6, 6);
+}
+.nav-item .navlink.active{
+    color: rgb(113, 6, 6);
+    /* bottom: -12px;
+    border-bottom: 4px solid rgb(113, 6, 6); */
+}
+.nav-item .navlink.active::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px; 
+}        
+header .navbar .container ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all 1s ease;
+
+}
+header .navbar .container ul li a:hover::after{
+    width: 100%;
+}
+ header .navbar .container  .nav-menu ul li i{
+    color: rgb(113, 6, 6);
+   
+} 
+header .navbar .container .search{
+    color: rgb(113, 6, 6);
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 2px;
+    position: relative;
+}
+header .navbar .container .search i{
+    padding-right: 5px;
+    cursor: pointer;
+}
+
+header .navbar .container .search .fa-user::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all 1s ease;
+    
+}
+header .navbar .container .search .fa-user:hover::after{
+    width: 100%;
+}
+
+/* ===============================end of header====================== */
+/* ===============================banner====================== */
+.banner{
+    width: 100%;
+    height: 1000px;
+    top: 0;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgb(200, 202, 200),rgb(234, 237, 234));
+    overflow: hidden;
+}
+.banner video{
+    /* position: absolute;
+    z-index: -1; */
+    /* top: 1%;  */
+}
+
+.banner .container .row{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.banner .container .row h1{
+    position: absolute;
+    z-index: 2; 
+    font-size: 75px;
+    font-weight: 700;
+    color: rgb(121, 131, 11);
+    top: 22%;
+    left: 40%;
+}
+.banner .container .row h1 span{
+    display: block;
+    font-size: 50px;
+}
+/* ===================================end of banner======================================= */
+/* ====================================== transport===================================== */
+.transport{
+    
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+.transport .container .row{
+    width: 100%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.transport .container .row .content{
+   width: 100%;
+    height: 20%;
+    padding-bottom: 40px; 
+}
+
+.transport .container .row .content h2{
+    padding-bottom: 20px;
+    padding-top: 30px;
+}
+.transport .container .row .content p{
+    padding-bottom: 10px;
+}
+.transport .container .row .transport-part2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.transport .container .row .transport-part2 .trans-card{
+    width: 23%;
+    height: 100%;
+}
+.transport .container .row .transport-part2 .trans-card h3{
+    padding-bottom: 12px;
+}
+
+.transport .container .row .transport-part2 .trans-card p{
+    padding-bottom: 20px;
+}
+/* ===========================================end of transport================================= */
+/* =========================================== food ===================================== */
+.food{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(249, 232, 234);
+}
+.food .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.food .container .row .content{
+    width: 100%;
+    height: 20%;
+    padding-bottom: 10px;
+}
+.food .container .row .food-part2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.food .container .row .food-part2 .food-card{
+    width: 23%;
+    height: 100%;
+}
+.food .content h2{
+    padding-bottom: 15px;
+}
+.food .content p{
+    padding-bottom: 10px;
+}
+/* ================================================== end of food================================ */
+/* ================================================= stay============================================= */
+.stay{
+    width: 100%;
+    height: 100%;
+}
+.stay .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.stay .container .row .content{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+    padding-bottom: 30px;
+}
+.stay .container .row .content h2{
+    padding-bottom: 10px;
+}
+.stay .container .row .content p{
+    padding-bottom: 10px;
+    width: 80%;
+}
+.stay .container .row .stay-part2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.stay .container .row .stay-card{
+    width: 23%;
+    height: 100%;
+}
+
+
+/* ================================end of stay========================================== */
+/* ================================entertainment================================== */
+.entertainment{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(248, 235, 237);
+}
+.entertainment .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+.entertainment .container .row .content{
+    width: 100%;
+    height: 20%;
+    padding-bottom: 30px;
+}
+.entertainment .container .row .content h2{
+    padding-bottom: 10px;
+}
+.entertainment .container .row .content p{
+    padding-bottom: 10px;
+    width: 80%;
+}
+.entertainment .container .row .entertain-part2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+/* .entertainment a{
+    padding: 10px 20px;
+    border: 2px solid #fff;
+    background: linear-gradient(rgb(255, 132, 0,0.3),rgba(255,133,8,0.6));
+    width: 150px;
+    margin-top: 40px;
+
+} */
+/* ============================================= end of entertainment================================== */
+/* ==========================================footer===================================== */
+footer{
+    width: 100%;
+    height: auto;
+    background-color: rgb(7, 7, 63);
+    color: #ffffff;
+}
+footer .footertop{
+    width: 100%;
+    height: 80%;
+    
+}
+.footertop .container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+.footertop .container .foot-part2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footertop .foot-logo{
+    width: 85px;
+    height: 20%;
+    padding: 0 0 25px 0;
+}
+.footertop .foot-logo img{
+    width: 100%;
+}
+ .foot-part2 a{
+    color: #fff;
+} 
+.foot-part2 .foot-card{
+    width: 23%;
+}
+.foot-part2 .foot-card .b1{
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.foot-part2 .foot-card form{
+    padding-top: 20px;
+}
+.foot-part2 .foot-card input[type="email"]{
+    height: 40px;
+   width: 180px;
+   background-color: #fff;
+   border: none;
+}
+.foot-part2 .foot-card input[placeholder]{
+    padding-left: 60px;
+    font-weight: 600;
+    color: black;
+}
+.foot-part2 .foot-card ul li{
+    padding-bottom: 2px;
+}
+.foot-part2 .foot-card .b2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.foot-part2 .foot-card .b4{
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 8px;
+}
+.foot-part2 .b2{
+    padding-bottom: 15px;
+}
+.foot-part2 .foot-card .b2 li{
+    padding: 5px 20px;
+    background-color: rgb(29, 29, 89);
+    font-weight: 500;
+    border-radius: 15px;
+   
+}
+.b2 span{
+    font-size: 12px;
+    display: block;
+}
+.foot-part2 .foot-card .b3{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.foot-part2 .foot-card .b3 li{
+    padding-right: 30px;
+}
+.foot-part2 .foot-card input[type="button"]{
+    height: 40px;
+    width: 80px;
+    margin-left: -4px;
+    font-weight: 600;
+    background-color: #fad55b;
+    border: none;
+    color: rgb(84, 82, 82);
+
+}
+
+footer .footerbottom{
+    width: 100%;
+    height: 20%;
+    border-top: 2px solid #fff;
+}
+.footerbottom .container{
+    width: 100%;
+    padding-top: 20px;
+    /* height: 100%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footerbottom .container p{
+    padding-left: 20px;
+}
+.footerbottom .container p a{
+    color: #fff;
+}
+.footerbottom .container ul{
+    display: flex;
+}
+.footerbottom .container ul li{
+    padding: 0 25px;
+}

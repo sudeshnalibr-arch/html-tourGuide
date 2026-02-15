@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@media screen and (max-width:1199px){
+/* ==================================navbar============================== */
+header .navbar .container .nav-menu ul{
+    padding-left: 30px;
+}
+header .navbar .container .nav-menu ul li a{
+    font-size: 16px;
+}
+header .navbar .container .search{
+    font-size: 16px;
+}
+/* ==================================package============================== */
+    /* .package .package-part2 .package-card{
+        width: 23%;
+    } */
+    .package .package-part2 .package-card h3{
+        font-size: 21px;
+    }
+/* ======================================contact====================== */
+    .contact .container .row .contact-content h2{
+        font-size: 51px;
+    }
+
+/* ===================================footer========================= */
+    footer{
+        font-size: 14px;
+    }
+    .foot-part2 .foot-card .b2 li{
+        padding: 5px 10px;
+        background-color: rgb(29, 29, 89);
+        border-radius: 15px;
+       
+    }
+    .foot-part2 .foot-card input[type="email"]{
+        height: 40px;
+       width: 150px;
+       background-color: #fff;
+       border: none;
+    }
+    .foot-part2 .foot-card input[placeholder]{
+        padding-left: 30px;
+    }
+    .foot-part2 .foot-card input[type="button"]{
+        height: 40px;
+        width: 70px;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .contact-content h2{
+        font-size: 46px;
+    }
+    .contact-content h2 span{
+        font-size: 40px;
+    }
+    .contact-content p{
+        font-size: 16px;
+    }
+    .package .package-part2 .package-card{
+        width: 24%;
+    }
+    .package .package-part2 .package-card h3{
+        font-size: 20px;
+    }
+
+/* ======================================contact=========================== */
+    .contact .container .row .contact-content{
+        width: 40%;
+    }
+    .contact .container .row .contact-form{
+        width:56%;
+    }
+    .contact-form #txt{
+        width: 100%;
+    }
+/* ======================================footer=========================== */
+    .foot-part2 .foot-card{
+        font-size: 14px;
+    }
+    .foot-part2 .foot-card .b2 li{
+        padding: 3px 6px;
+        background-color: rgb(29, 29, 89);
+        border-radius: 15px;
+       
+    }
+    .foot-part2 .foot-card input[type="email"]{
+        height: 40px;
+       width: 140px;
+       background-color: #fff;
+       border: none;
+    }
+    .foot-part2 .foot-card input[placeholder]{
+        /* padding-left: 10px;  */
+        font-weight: 600;
+        color: black;
+    }
+    .foot-part2 .foot-card input[type="button"]{
+        height: 40px;
+        width: 60px;
+        margin-left: -4px;
+        font-weight: 600;
+        background-color: #fad55b;
+        border: none;
+    
+    }
+}
+
+@media screen and (max-width:991px) {
+/* ==============================navbar========================== */
+header .navbar .container .search .fa-user{
+    color: rgb(132, 12, 12);
+
+  }
+  
+  header .navbar .container .search .ico-bar{
+   display: inline;
+   color: rgb(132, 12, 12);
+   padding: 0 30px 0 10px;
+   font-size: 20px;
+   font-weight: 800;
+  }
+  header .navbar .container .nav-menu ul{
+    padding: 0; 
+   display:block;
+   position: absolute; 
+   top: 80px;
+   width: 100%;
+    left: 0; 
+    background-color: rgb(205, 79, 79);
+   /* background: linear-gradient(rgba(200,205,211,0.3),rgba(206, 122, 122, 0.973)); */
+   text-align: center;
+  }
+  header .navbar .container .nav-menu ul li{
+   padding: 15px 0;
+   margin: 0 30px;
+  } 
+  .nav-item .navlink.active::after{
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -5px; 
+}   
+
+/* ==============================banner========================== */
+    .banner h1{
+        font-size: 68px;
+    }
+/* ==============================contact======================== */
+    .contact-content h2{
+        font-size: 38px;
+    }
+    .contact-content h2 span{
+        font-size: 38px;
+    }
+    .contact-content p{
+        font-size: 15px;
+    }
+    .contact-content .contact-icon ul li{
+        margin-right: 10px;
+    }
+    /* .contact .container .row .contact-form #txt{
+        width: 100%;
+    } */
+/* ==================================location===================== */
+    .location{
+        width: 100%;
+        height: 510px;
+    }
+/* ===============================package========================= */
+    .package .container .row .package-part2{
+        
+        display: flex;
+        /* flex-direction: column; */
+        justify-content: center;
+        align-items: center;
+    }
+    .package .package-part2 .package-card{
+        width: 44%;
+        margin: 15px;
+    }
+/* ===================================footer========================== */
+    footer .footertop .container .foot-part2{
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 38%;
+        padding: 20px;
+        font-size: 14x;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2{
+        justify-content: start;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 li{
+        margin-right: 25px;
+    }
+}
+
+@media screen and (max-width:767px) {
+/* ================================banner============================ */
+    .banner h1{
+        font-size: 65px;
+        left: 30%;
+    }
+/* ================================contact======================= */
+    .contact .container .row{
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .contact .container .row .contact-content{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+    .contact .container .row .contact-content .contact-icon{
+        position: absolute;
+        z-index: 1;
+        top: 212%;
+        left: 58%;
+    }
+    .contact .container .row .contact-form{
+        width: 70%;
+    }
+    .contact-content h2{
+        font-size: 35px;
+    }
+    .contact-content h2 span{
+        font-size: 31px;
+    }
+    .contact-content p{
+        font-size: 15px;
+    }
+    .contact-content .contact-icon ul li{
+        margin-right: 10px;
+        padding: 6px 15px;
+    }
+    
+    .contact-form input[type="text"]{
+        width: 49%;
+        height: 35px;
+       
+    }
+    .contact-form input[type="email"]{
+        width: 49%;
+        height: 35px;
+        
+    }
+    
+    .contact-form #txt{
+        /* width: 400px;  */
+        /* height: 120px;
+       border: none;
+        background-color: rgba(240, 186, 186, 0.4);
+        border-radius: 5px; */
+    }
+    .contact-form input[type="button"]{
+        /* width: 120px; */
+        height: 35px;
+        border: none;
+        background: rgb(240, 83, 26);
+        color: #fff;
+        font-size: 16px;
+        font-weight: 600;
+        /* margin-left: 100px; */
+        border-radius: 15px;
+    }
+
+
+/* ===================================location=========================== */
+    .location{
+        width: 100%;
+        height: 450px;
+    }
+/* ===================================package======================== */
+    .package .container .row h2{
+        font-size: 40px;
+    }
+/* ==================================footer=============================== */
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 48%;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width:575px) {
+/* ==============================banner============================== */
+    .banner h1{
+        font-size: 60px;
+        left: 25%;
+    }
+
+/* ================================contact========================== */
+    .contact .container .row{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .contact .container .row .contact-content{
+        width: 100%;
+        height: 20%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .contact .container .row .contact-form{
+        width: 100%;
+        height: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .contact .container .row .contact-content .contact-icon{
+        left: 45%;
+    }
+    .contact .container .row .contact-content .contact-icon ul li{
+        margin-right: 6px;
+    }
+/* ========================================================location========================== */
+    .location{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .location .location-image{
+        width: 100%;
+    }
+    .location .location-map{
+        width: 100%;
+        border: none;
+        border-bottom: 6px solid brown;
+    }
+/* ==========================================package========================== */
+    .package .container .row h2{
+        font-size: 35px;
+        width: 100%;
+        text-align: center;
+
+    }
+    .package .container .row .package-card{
+        width: 75%;
+    }
+/* ====================================footer============================ */
+footer .footertop .container .foot-part2 .foot-card .b2{
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .footertop .container .foot-part2 .foot-card .b2 li{
+   margin-bottom: 10px;
+}
+footer .footertop .container .foot-part2 .foot-card .b2 a{
+    padding: 4px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+footer .footertop .container .foot-part2 .foot-card .b3{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+footer .footerbottom .container{
+    font-size: 12px;
+}
+footer .footerbottom .container p{
+    font-size: 12px;
+    padding-bottom: 10px;
+}
+footer .footerbottom .container ul li{
+    padding: 0 4px 10px 4px;
+}
+.foot-part2 .foot-card input[type="email"]{
+    height: 40px;
+   width: 120px;
+   background-color: #fff;
+   border: none;
+}
+.foot-part2 .foot-card input[placeholder]{
+    /* padding-left: 10px;  */
+    font-weight: 600;
+    color: black;
+}
+.foot-part2 .foot-card input[type="button"]{
+    height: 40px;
+    width: 50px;
+    margin-left: -4px;
+    font-weight: 600;
+    background-color: #fad55b;
+    border: none;
+
+}
+
+}
+
+@media screen and (max-width:480px) {
+/* ========================banner========================= */
+    .banner h1{
+        font-size: 55px;
+        left: 21%;
+    }
+/* ========================contact======================== */
+    .contact .container .row .contact-content h2{
+        font-size: 45px;
+    }
+    .contact .container .row .contact-content .contact-icon{
+        top: 218%;
+    }
+}
+
+@media screen and (max-width:350px) {
+/* ============================banner========================= */
+     .banner h1{
+        font-size: 49px;
+        left: 14%;
+    } 
+
+/* =================================contact========================= */
+.contact .container .row .contact-content h2{
+    font-size: 40px;
+}
+.contact .container .row .contact-content h2 span{
+    font-size: 28px;
+}
+.contact .container .row .contact-content .contact-icon{
+    top: 224%;
+}
+/* ================================package=========================== */
+    .package .container .row .package-card{
+        width: 85%;
+    }
+ /*==============================footer================================ */
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+        padding: 4px 40px;
+        text-align: left;
+    }
+    footer .footerbottom .container{
+        flex-direction: column;
+    }
+    footer .footerbottom .container ul li{
+        padding: 0 20px;
+    }
+}
+@media screen and (max-width:351px) {
+    footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+        padding: 4px 36px;
+        text-align: left;
+    }
+}

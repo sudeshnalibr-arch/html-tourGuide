@@ -1,0 +1,526 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+section,
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+section{
+    padding: 50px 0;
+}
+.container{
+    max-width:1400px ;
+    padding: 0 15px;
+    margin:0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+body{ 
+    
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+h2{
+    font-size: 45px;
+    color: rgb(239, 108, 96);
+}
+/* =================================end of common class============================== */
+/* ======================================== navbar ================================== */
+header .navbar{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(205, 79, 79);
+    /* background: linear-gradient(rgba(206, 122, 122, 0.973),rgba(200,205,211,0.3)); */
+    top: 0;
+    /* color: rgb(238, 80, 12); */
+    transition: all 0.5s ease;
+    z-index: 100;
+    position: fixed;
+    
+}
+header .navbar .container{
+   width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+header .navbar .container .logo{
+    height: 100px;
+    width: 80px;
+    
+}
+header .navbar .container .logo img{
+    width: 100%;
+    
+}
+header .navbar .container .nav-menu ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 210px;  
+    
+}
+.navbar .container .search .ico-bar{
+    display: none;
+}
+header .navbar .container ul li{
+    margin: 0 18px;
+    position: relative;
+}
+header .navbar .container ul li a{
+    color: rgba(239, 233, 233, 0.958);
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+header .navbar .container ul li a:hover{
+    color: rgb(113, 6, 6);
+    
+}
+.nav-item .navlink.active{
+    color: rgb(113, 6, 6);
+    /* bottom: -12px;
+    border-bottom: 4px solid rgb(113, 6, 6); */
+}
+.nav-item .navlink.active::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px; 
+}        
+header .navbar .container ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all 1s ease;
+
+}
+header .navbar .container ul li a:hover::after{
+    width: 100%;
+}
+ header .navbar .container  .nav-menu ul li i{
+    color: rgb(113, 6, 6);
+   
+} 
+header .navbar .container .search{
+    color: rgb(113, 6, 6);
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 2px;
+    position: relative;
+}
+header .navbar .container .search i{
+    padding-right: 5px;
+    cursor: pointer;
+}
+
+header .navbar .container .search .fa-user::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -16px;
+    left: 50%;
+    transform: translate(-50%);
+    transition: all 1s ease;
+    
+}
+header .navbar .container .search .fa-user:hover::after{
+    width: 100%;
+}
+
+/* ===============================end of navbar====================== */
+/* ========================================= banner ================================= */
+.banner{
+    width: 100%;
+    height: 600px;
+    background-color: black;
+    background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.45)),url(../IMAGE/contactus/contactbanner.jpg);
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.banner h1{
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 36%;
+    font-size: 75px;
+    color: rgb(245, 223, 217);
+}
+/* ============================================= end of banner =================================== */
+/* ============================================== contact ======================================= */
+.contact{
+    width: 100%;
+    height: auto;
+    background-color: rgb(211, 246, 246);
+}
+.contact .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.contact-content{
+    width: 30%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+   padding-bottom: 20px;
+}
+.contact-content h2{
+    /* padding-top: 0px; */
+    font-size: 55px;
+    padding-bottom: 25px;
+}
+.contact-content h2 span{
+    display: block;
+    font-size: 45px;
+    padding-top: 20px;
+    /* padding-bottom: 10px; */
+}
+.contact-content p{
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(82, 14, 14);
+    padding-bottom: 20px;
+}
+.contact-content .contact-icon ul{
+    display: flex;
+}
+.contact-content .contact-icon ul li{
+    padding: 10px 20px;
+    border-radius: 15px;
+    background-color: rgb(177, 252, 227);
+    margin-top: 30px;
+    margin-right: 20px;
+   
+}
+.contact-content .contact-icon ul li a{
+    color: black;
+}
+.contact-form{
+    padding-top: 8px;
+   
+}
+.contact-form input{
+    background-color: rgba(240, 186, 186, 0.4);
+    border-radius: 5px;
+    border: none;
+}
+.contact-form input[type="text"]{
+    width: 49.5%;
+    height: 45px;
+   
+}
+.contact-form input[type="email"]{
+    width: 49.5%;
+    height: 45px;
+    
+}
+
+.contact-form #txt{
+    width: 600px; 
+    height: 140px;
+   border: none;
+    background-color: rgba(240, 186, 186, 0.4);
+    border-radius: 5px;
+}
+.contact-form input[placeholder]{
+   padding-left: 5px;
+
+}
+.contact-form input[type="button"]{
+    width: 24%;
+    height: 45px;
+    border: none;
+    background: rgb(240, 83, 26);
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    /* margin-left: 100px; */
+    border-radius: 15px;
+}
+/* =========================================== end of contact==================================== */
+/* ============================================ location =================================== */
+.location{
+    width: 100%;
+    height: 570px;
+    background-color: rgb(250, 244, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* .location .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+.location .location-image{
+    width: 47%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border-left: 6px solid brown; */
+    /* border-top: 6px solid brown; */
+    background-color: brown;
+}
+.location-image img{
+    width: 100%;
+}
+.location-image p{
+    font-weight: 500;
+    color: rgb(7, 32, 32);
+}
+.location .location-map{
+    width: 53%;
+    height: 100%;
+    /* margin-left: 10px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    border: 6px solid brown;
+    /* border-top: none; */
+
+}
+.location-map iframe{
+    width: 100%;
+}
+/*========================================= end of location ======================================= */
+/* ======================================= package ======================================= */
+.package{
+    width: 100%;
+    height: auto;
+}
+.package .container .row{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+.package .container .row h2{
+    padding-bottom: 50px;
+}
+.package .container .row .package-part2{
+    width: 100%;
+    height: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.package-part2 .package-card{
+    width: 24%;
+    height: 100%;
+    background-color: rgb(252, 240, 252);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    border-radius: 10px;
+    position: relative;
+    padding: 20px;
+    text-align: center;
+}
+.package-card .content h3{
+    padding-bottom: 20px;
+    color: brown;
+    font-size: 26px;
+}
+.package-card .content p{
+    padding-bottom: 4px;
+    font-weight: 500;
+    color: rgb(54, 34, 34);
+}
+.package-card .discount{
+    height: 50px;
+    width: 130px;
+    border-radius: 50%;
+    background-color: brown;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* ============================================ footer =========================== */
+footer{
+    width: 100%;
+    height: auto;
+    background-color: rgb(7, 7, 63);
+    color: #ffffff;
+}
+footer .footertop{
+    width: 100%;
+    height: 80%;
+    
+}
+.footertop .container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: start;
+}
+
+.footertop .container .foot-part2{
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footertop .foot-logo{
+    width: 85px;
+    height: 20%;
+    padding: 0 0 25px 0;
+}
+.footertop .foot-logo img{
+    width: 100%;
+}
+ .foot-part2 a{
+    color: #fff;
+} 
+.foot-part2 .foot-card{
+    width: 23%;
+}
+.foot-part2 .foot-card .b1{
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+.foot-part2 .foot-card form{
+    padding-top: 20px;
+}
+.foot-part2 .foot-card input[type="email"]{
+    height: 40px;
+   width: 180px;
+   background-color: #fff;
+   border: none;
+}
+.foot-part2 .foot-card input[placeholder]{
+    padding-left: 60px;
+    font-weight: 600;
+    color: black;
+}
+.foot-part2 .foot-card ul li{
+    padding-bottom: 2px;
+}
+.foot-part2 .foot-card .b2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.foot-part2 .foot-card .b4{
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 8px;
+}
+.foot-part2 .b2{
+    padding-bottom: 15px;
+}
+.foot-part2 .foot-card .b2 li{
+    padding: 5px 20px;
+    background-color: rgb(29, 29, 89);
+    font-weight: 500;
+    border-radius: 15px;
+   
+}
+.b2 span{
+    font-size: 12px;
+    display: block;
+}
+.foot-part2 .foot-card .b3{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.foot-part2 .foot-card .b3 li{
+    padding-right: 30px;
+}
+.foot-part2 .foot-card input[type="button"]{
+    height: 40px;
+    width: 80px;
+    margin-left: -4px;
+    font-weight: 600;
+    background-color: #fad55b;
+    border: none;
+    color: rgb(84, 82, 82);
+
+}
+
+footer .footerbottom{
+    width: 100%;
+    height: 20%;
+    border-top: 2px solid #fff;
+}
+.footerbottom .container{
+    width: 100%;
+    padding-top: 20px;
+    /* height: 100%; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.footerbottom .container p{
+    padding-left: 20px;
+}
+.footerbottom .container p a{
+    color: #fff;
+}
+.footerbottom .container ul{
+    display: flex;
+}
+.footerbottom .container ul li{
+    padding: 0 25px;
+}
+
+
+
+
+
+
+
+
+

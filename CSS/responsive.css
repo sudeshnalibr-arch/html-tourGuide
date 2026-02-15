@@ -1,0 +1,1074 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@media screen and (max-width:1199px) {
+/* ====================================navbar==================== */
+    header .navtop .container .icons ul li{
+        padding: 0 8px ;
+    }
+    header .navtop .container .address p{
+        padding: 0 8px;
+        font-size: 14px;
+    }
+    header .navbar .container .nav-menu ul{
+         padding-left: 30px;
+    }
+    header .navbar .container .nav-menu ul li a{
+        font-size: 16px;
+    }
+    header .navbar .container .search{
+        font-size: 16px;
+       }
+    /* ========================================== services====================================== */
+    .services .container .row .heading{
+        width: 75%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout{
+        width: 100%;
+        height: 100%;
+    }
+    
+    .serv-image{
+    height: 100%;
+    width: 100%;
+    }
+    .serv-back{
+        height: 86%;
+    }
+    /* ================================== destination============================== */
+    .destination .container .row .dest-part2 .dest-layout{
+
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        /* width: 33%; */
+        top: 30%;
+    }
+    .top{
+        top: 13%;
+    }
+    .bottom{
+        bottom:35%;
+        left:50%;
+      }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:13%;
+        /* width: 2px; */
+        height: 52%; 
+      }
+      .dest-card:hover .right{
+        top:13%;
+        /* width: 2px; */
+        height: 52%;
+      }
+
+      /* ==============================================events================================== */
+      .events .container .row .event-part2 .event-card .event-overlay a{
+        padding: 3px 2px;
+        font-size: 12px;
+      }
+    /* ==========================================purpose============================== */
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-text p{
+        letter-spacing: 0;
+        font-weight: 400;
+        font-size: 16px;
+    }
+
+    /* ==============================================gallery=================================== */
+    .gallery .container .row .gallery-part2 .gallery-card{
+        width: 31%;
+    }
+    /* ===============================================footer==================================== */
+    footer{
+        font-size: 14px;
+    }
+    .foot-part2 .foot-card .b2 li{
+        padding: 5px 10px;
+        background-color: rgb(29, 29, 89);
+        border-radius: 15px;
+       
+    }
+    .foot-part2 .foot-card input[type="email"]{
+        height: 40px;
+       width: 150px;
+       background-color: #fff;
+       border: none;
+    }
+    .foot-part2 .foot-card input[placeholder]{
+        padding-left: 30px;
+    }
+    .foot-part2 .foot-card input[type="button"]{
+        height: 40px;
+        width: 70px;
+    }
+}
+
+/* ============================================================== */
+@media screen and (max-width:1024px) {
+/* ================================services========================= */
+    .services{
+        width: 100%;
+        height: auto; 
+    }
+    /* .services .container .row .serv-part2 .serv-card-layout{
+        width: 100%;
+        height: 100%;
+    } */
+    .services .container .row .serv-part2 .serv-card-layout{
+        justify-content: center;
+        
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-card{
+        width: 35%;
+       
+        margin: 20px 20px 40px 20px;
+        
+        
+    }
+    .serv-image
+    {
+    height: 100%;
+    width: 100%;
+    }
+    .serv-back{
+        width: 100%;
+        height: 106%;
+    }
+    /* ================================== destination============================== */
+    .destination .container .row .dest-part2 .dest-layout{
+
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 32%;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        top: 20%;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card h3{
+        font-size: 26px;
+    }
+
+    /* ================================== destination-card hover============================== */
+    
+    .bottom{
+        bottom:45%;
+        left:50%;
+      }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:13%;
+        /* width: 2px; */
+        height: 42%; 
+      }
+      .dest-card:hover .right{
+        top:13%;
+        /* width: 2px; */
+        height: 42%;
+      } 
+    /* ========================================= events ============================= */
+    .events .container .row .event-part2 .event-card .event-overlay{
+        top: 70%;
+    }
+    /* ================================footer============================== */
+    .foot-part2 .foot-card{
+        font-size: 14px;
+    }
+    .foot-part2 .foot-card .b2 li{
+        padding: 3px 6px;
+        background-color: rgb(29, 29, 89);
+        border-radius: 15px;
+       
+    }
+    .foot-part2 .foot-card input[type="email"]{
+        height: 40px;
+       width: 140px;
+       background-color: #fff;
+       border: none;
+    }
+    .foot-part2 .foot-card input[placeholder]{
+        /* padding-left: 10px;  */
+        font-weight: 600;
+        color: black;
+    }
+    .foot-part2 .foot-card input[type="button"]{
+        height: 40px;
+        width: 60px;
+        margin-left: -4px;
+        font-weight: 600;
+        background-color: #fad55b;
+        border: none;
+    
+    }
+    
+}
+
+/* ========================================================== */
+@media screen and (max-width:991px){
+   /* .container{
+    padding: 0;
+   }  */
+   header .navbar .container .search .fa-user{
+     color: rgb(132, 12, 12);
+
+   }
+   
+   header .navbar .container .search .ico-bar{
+    display: inline;
+    color: rgb(132, 12, 12);
+    padding: 0 30px 0 10px;
+    font-size: 20px;
+    font-weight: 800;
+   }
+   header .navbar .container .nav-menu ul{
+     padding: 0; 
+    display:block;
+    position: absolute; 
+    top: 80px;
+    width: 100%;
+     left: 0; 
+   
+    background: linear-gradient(rgba(200,205,211,0.3),rgba(206, 122, 122, 0.973));
+    text-align: center;
+   }
+   header .navbar .container .nav-menu ul li{
+    padding: 15px 0;
+    margin: 0 30px;
+   } 
+   .nav-item .navlink.active::after{
+    content: "";
+    position: absolute;
+    width: 30%;
+    height: 4px;
+    background-color: rgb(113, 6, 6);
+    bottom: -5px; 
+    }   
+
+   header .navtop{
+    height: 45px;
+   
+   }
+   
+    header .navtop .container .address1 a{
+    display: inline;
+    color: #fff;
+    padding: 2px 10px;
+    }
+    header .navtop .container .address1{
+    display: inline;
+    }
+
+    header .navtop .container .address{
+    display: none;
+    }
+/* ============================banner============================ */
+    .ban-video{
+        width: 60%;
+    }
+    .ban-video video{
+        width: 100%;
+    }
+    .banner .container .row h1{
+        font-size: 62px;
+    } 
+
+  
+    /* ==================================== services==================================== */
+    .services .container .row .heading {
+        width: 75%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back{
+        height: 102%;
+        width: 100%;
+        } 
+        .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content h3{
+            font-size: 31px;
+        }
+        .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content p{
+            font-size: 18px;
+        }
+    
+    /*=================================== destination=================================== */
+    .destination .container .row .heading{
+        width: 100%;
+        text-align: center;
+    }
+    .destination .container .row .heading p{
+        text-align: center;
+    }
+    .destination .container .row .dest-part2{
+        flex-wrap: wrap;
+    }
+    .destination .container .row .dest-part2 .dest-layout{
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 47.5%;
+        margin: 0 12px;
+        /*  */
+        
+     }  
+     .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        top: 35%;
+     }
+     .top{
+        top: 15%;
+     }
+     .bottom{
+        bottom:25%;
+        left:50%;
+      }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:15%;
+        /* width: 2px; */
+        height: 60%; 
+      }
+      .dest-card:hover .right{
+        top:15%;
+        /* width: 2px; */
+        height: 60%;
+      } 
+
+    /* ==================================events=================================== */
+    .events .container .row .event-part2{
+        flex-wrap: wrap;
+    }
+    .events .container .row .event-part2 .event-card{
+        width: 28%;
+        margin-bottom: 180px; 
+    }
+    .events .container .row .event-part2 .event-card .event-overlay{
+        padding: 3px 6px;
+        top: 110%;
+        
+    }
+    .events .container .row .event-part2 .event-card .event-overlay a{
+        font-size: 14px;
+    }
+
+    /* ==================================footer================================= */
+    footer .footertop .container .foot-part2{
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 38%;
+        padding: 20px;
+        font-size: 14x;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2{
+        justify-content: start;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 li{
+        margin-right: 25px;
+    }
+}
+
+/* ================================================================================= */
+@media screen and (max-width:767px) {
+   /* ==================================== banner =============================== */
+    .banner {
+        width: 100%;
+        /* height: 100%; */
+        justify-content: center;
+        align-items: center;
+    }  
+    .banner .container .row h1{
+        font-size: 52px;
+    }
+    /*=========================================services===============================  */
+    .services .container .row .heading{
+        width: 100%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-card{
+        width: 52%;
+        /* padding: 40px; */
+        margin: 30px 30px 60px 30px;
+        
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back{
+        width: 100%;
+        height: 116%;
+    } 
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content{
+        height: 100%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content h3{
+        font-size: 33px;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content p{
+        font-size: 20px;
+    }
+    /* ===============================================destination===================================== */
+    .destination .container .row .heading p{
+        text-align: center;
+    }
+    /* .destination .container .row .dest-part2{
+        justify-content: space-between;
+    } */
+    .destination .container .row .dest-part2 .dest-layout{
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 70%;
+        /* padding-bottom: 50px; */
+        margin-bottom: 40px;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        top: 38%;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front h3{
+        font-size: 35px;
+    }
+    .top{
+        top:15%;
+        left:50%;
+    }
+    .bottom{
+        bottom:10%;
+        left:50%;
+      }
+      .left{
+        top:60%;
+        left:10%;
+      }
+      .right{
+        top:60%;
+        right:10%;
+      }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:15%;
+        /* width: 2px; */
+        height: 75%; 
+      }
+      .dest-card:hover .right{
+        top:15%;
+        /* width: 2px; */
+        height: 75%;
+      }  
+    
+    /* =========================================== events============================================= */
+    .events .container .row .event-part2 .event-card{
+        width: 38%;
+        margin-bottom: 220px;
+    }
+    .events .container .row .heading{
+        justify-content: center;
+        align-items: center;
+    }
+    .events .container .row .heading h2{
+        color: #ffaf04;
+    }
+    /* =======================================gallery=============================== */
+    .gallery{
+        width: 100%;
+        height: auto;
+    }
+    .gallery .container{
+        height: 100%;
+        width: 100%;
+    }
+    .gallery .container .row .heading h2{
+        font-size: 35px;
+        font-weight: 900;
+    }
+
+    .gallery .container .row .heading p{
+        font-size: 18px;
+    }
+
+    .gallery .container .row p{
+        font-size: 16px;
+        width: 100%;
+    }
+    .gallery .container .row a{
+        padding: 4px 15px;
+    }
+    .gallery .container .row:nth-child(2){
+       height: 40%;
+       top: 58%;
+    }
+    .gallery .container .row:nth-child(1){
+        top: 4%;
+        height: 52%;
+    }
+    .gallery .container .row .heading{
+        width: 100%;
+    }
+    .gallery .container .row .gallery-part2{
+        flex-direction: column;
+    }
+    .gallery .container .row .gallery-part2 .gallery-card{
+        width: 45%;
+        padding-bottom: 10px;
+    }
+    .gallery .container .row .about-image{
+        width: 60%;
+        margin-bottom: 40px;
+    }  
+    
+    /* ==================================footer============================ */
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 48%;
+        font-size: 12px;
+    }
+    
+}
+
+/* ====================================================================== */
+@media screen and (max-width:575px) {
+    .banner .container .row h1{
+        font-size: 40px;
+    }
+    .banner .container .row p{
+        top: 53%;
+        left: 45%;
+    }
+/* ===============================================services================================ */
+    .services .container .row .serv-part2 .serv-card-layout .serv-card{
+        width: 70%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back{
+        width: 100%;
+        height: 116%;
+    }  
+/* ==================================destination====================== */
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 90%;
+    }
+    .bottom{
+        bottom:15%;
+        left:50%;
+      }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:15%;
+        /* width: 2px; */
+        height: 70%; 
+      }
+      .dest-card:hover .right{
+        top:15%;
+        /* width: 2px; */
+        height: 70%;
+      } 
+    /* =================================events================================ */
+      .events .container .row .event-part2 .event-card{
+        width: 50%;
+        margin-bottom: 195px;
+    }
+    .events .container .row .event-part2 .event-card:nth-child(5){
+        margin-bottom: 184px;
+    }
+    /* ===========================================purpose======================= */
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-text{
+        height: 40%;
+        width: 100%;
+        /* padding-top: 15px; */
+    }
+    .purpose .container .row  .purpose-card{
+        width: 100%;
+    }
+    .purpose .container .row .swiper{
+        width: 80%;
+    }
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-text a{
+        padding: 5px 14px;
+    }
+    /* ==================================review=================================== */
+    .review .container .row .swiper{
+        width: 80%;
+    }
+    /* ================================= gallery================================= */
+    .gallery{
+        width: 100%;
+        height: auto;
+    }
+    .gallery .container{
+        height: 100%;
+        width: 100%;
+    }
+    .gallery .container .row{
+        width: 70%;
+    }
+    .gallery .container .row .heading h2{
+        font-size: 35px;
+        font-weight: 900;
+    }
+
+    .gallery .container .row .heading p{
+        font-size: 18px;
+    }
+
+    .gallery .container .row p{
+        font-size: 16px;
+        width: 100%;
+    }
+    .gallery .container .row a{
+        padding: 4px 15px;
+    }
+    .gallery .container .row:nth-child(2){
+        height: 40%;
+        top: 58%;
+     }
+     .gallery .container .row:nth-child(1){
+         top: 3%;
+         height: 52.6%;
+     }
+    /* .gallery .container .row .gallery-part2{
+        height: 80%;
+         display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center; 
+    } */
+    .gallery .container .row .gallery-part2 .gallery-card{
+        width: 59.5%;
+       
+    }
+    .gallery .container .row .gallery-part2 .gallery-card img{
+        width: 100%;
+        
+    } 
+    .gallery .container .row .heading{
+        width: 100%;
+    }
+    .gallery .container .row .heading h2{
+        font-size: 35px;
+    }
+    .gallery .container .row .heading p{
+        font-size: 16px;
+        font-weight: 600;
+        padding-bottom: 0;
+    }
+    .gallery .container .row p{
+        font-size: 16px;
+        width: 100%;
+        font-weight: 500;
+    }
+    .gallery .container .row a{
+       padding: 4px 15px; 
+    }
+    .gallery .container .row .about-image{
+        width: 70%;
+        margin-bottom: 40px;
+    }  
+    .gallery .container .row .about-image img{
+        width: 100%;
+    }
+    /* ========================================footer=============================== */
+    footer .footertop .container .foot-part2 .foot-card .b2{
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 li{
+       margin-bottom: 10px;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 a{
+        padding: 4px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+        padding: 0 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b3{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    footer .footerbottom .container{
+        font-size: 12px;
+    }
+    footer .footerbottom .container p{
+        font-size: 12px;
+        padding-bottom: 10px;
+    }
+    footer .footerbottom .container ul li{
+        padding: 0 4px 10px 4px;
+    }
+    .foot-part2 .foot-card input[type="email"]{
+        height: 40px;
+       width: 120px;
+       background-color: #fff;
+       border: none;
+    }
+    .foot-part2 .foot-card input[placeholder]{
+        /* padding-left: 10px;  */
+        font-weight: 600;
+        color: black;
+    }
+    .foot-part2 .foot-card input[type="button"]{
+        height: 40px;
+        width: 50px;
+        margin-left: -4px;
+        font-weight: 600;
+        background-color: #fad55b;
+        border: none;
+    
+    }
+
+}
+
+/* ======================================================================= */
+@media screen and (max-width:480px){
+    /* =============================================services================================= */
+    .services .container .row .heading p{
+        font-size: 18px;
+        font-weight: 600;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-card{
+        width: 85%;
+    }
+    /* =============================================destination============================== */
+    .destination .container{
+       padding-left: 0;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 98%;
+        margin-bottom: 0;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        top: 34%;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front h3{
+        font-size: 33px;
+    }
+
+    .bottom{
+        bottom:22%;
+        left:50%;
+    }
+    .top{
+        top:13%;
+        left: 50%;
+    }
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:13%;
+        /* width: 2px; */
+        height: 65%; 
+      }
+      .dest-card:hover .right{
+        top:13%;
+        /* width: 2px; */
+        height: 65%;
+      }  
+
+    /* ============================================= events================================= */
+    .events .container .row .event-part2 .event-card{
+        width: 65%;
+        margin-bottom: 230px;
+    }
+    .events .container .row .event-part2 .event-card:nth-child(5){
+        margin-bottom: 218px;
+    }
+    .events .container .row .event-part2 .event-card .event-overlay{
+        top: 122%;
+    }  
+    .events .container .row .event-part2 .event-card:nth-child(5) .event-overlay{
+        top: 119%;
+    }
+    /* =======================================purpose============================ */
+    .purpose .container .row .swiper{
+        width: 95%;
+    }
+    .review .swiper{
+        width: 95%;
+    }
+    /* ========================================== gallery =========================== */
+    .gallery .container{
+        padding-left: 0;
+    }
+    .gallery .container .row{
+        width: 74.5%;
+        left: 12%;
+    }
+    .gallery .container .row:nth-child(2){
+        height: 36%;
+        top: 61%;
+     }
+     .gallery .container .row:nth-child(1){
+         top: 3%;
+         height: 55%;
+     }
+    .gallery .container .row .gallery-part2 .gallery-card{
+        width: 69%;
+    }
+    .gallery .container .row p{
+        width: 100%;
+        padding-bottom: 0;
+        font-size: 15px;
+    }
+    /* ====================================footer============================ */
+    footer .footertop .container .foot-part2 .foot-card{
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        text-align: center;
+    }
+    footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+        padding: 4px 40px;
+        text-align: left;
+    }
+    footer .footerbottom .container{
+        flex-direction: column;
+    }
+    footer .footerbottom .container ul li{
+        padding: 0 20px;
+    }
+}
+
+/* ========================================================================= */
+@media screen and (max-width:350px){
+    .banner .container .row h1{
+        font-size: 35px;
+    }
+    .banner .container .row p{
+        font-size: 12px;
+        top: 53%;
+        left: 43%;
+    }
+    /* ========================================services====================== */
+    .services .container .row .heading{
+        width: 80%;
+    }
+    .services .container .row .heading h2{
+        font-size: 38px;
+        
+    }
+    .services .container .row .heading p{
+        font-size: 16px;
+        font-weight: 600;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-card{
+        width: 100%;
+        margin-bottom: -50px;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back{
+        width: 100%;
+        height: 79%;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content h3{
+        font-size: 28px;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content p{
+        font-size: 16px;
+        font-weight: 600;
+    }
+    .services .container .row .serv-part2 .serv-card-layout .serv-back .serv-content a{
+        padding: 5px 8px;
+        font-size: 16px;
+    }
+    /* =====================================destination============================= */
+    .destination .container{
+        padding-left: 0;
+    }
+    .destination .container .row .heading h2{
+        font-size: 38px;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card{
+        width: 98%;
+        margin-bottom: -50px;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front{
+        width: 90%;
+        top: 25%;
+    }
+    .destination .container .row .dest-part2 .dest-layout .dest-card .front h3{
+        font-size: 28px;
+        padding-bottom: 2px;
+    }
+    .bottom{
+        bottom:44%;
+        left:50%;
+    }
+    .top{
+        top:10%;
+        left: 50%;
+    } 
+    .dest-card:hover .top{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .bottom{
+        left:10%;
+        width: 80%;
+        /* height: 2px; */
+      }
+      .dest-card:hover .left{
+        top:10%;
+        /* width: 2px; */
+        height: 46%; 
+      }
+      .dest-card:hover .right{
+        top:10%;
+        /* width: 2px; */
+        height: 46%;
+      }  
+
+    /* ==================================events========================= */
+    .events .container .row .heading h2{
+        font-size: 38px;
+    }
+    .events .container .row .event-part2 .event-card{
+        width: 90%;
+    }
+    .events .container .row .event-part2 .event-card .event-overlay{
+        top: 150%;
+    }
+    .events .container .row .event-part2 .event-card:nth-child(5) .event-overlay{
+        top: 148%;
+    }
+
+    /* ==================================purpose============================ */
+    .purpose{
+        width: 100%;
+        height: 830px;
+    }
+    .purpose .container .row .heading{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        
+    }
+    .purpose .container .row .heading h2{
+        font-size: 38px;
+    }
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-image{
+        width: 320px; 
+        height: 380px;
+        padding-bottom: 0;
+        /* overflow: hidden; */
+    }
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-image img{
+        /* width: 100%; */
+    }
+    .purpose .container .row .purpose-part2 .purpose-card .purpose-text{
+        height: 200px;
+        width: 100%;
+        padding-top: 0;
+        margin-top: -10px;
+    }
+    .purpose .container .row .swiper{
+        width: 100%;
+        /* height: 620px !important; */
+    }
+    .purpose .container .row .swiper .swiper-wrapper{
+        width: 100%;
+        /* height: 580px !important; */
+    }
+    /* =======================================review=============================== */
+    .review .container .row .heading h2{
+        font-size: 38px;
+
+    }
+    .review .container .row .swiper{
+        width: 100%;
+    }
+    /* =======================================gallery============================= */
+    .gallery .container{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding-left: 0;
+    }
+    .gallery .container .row{
+        width: 80%;
+        align-items: center;
+        left: 10%;
+    }
+    /* .gallery .container .row:nth-child(2){
+        height: 40%;
+        top: 58%;
+     }
+     .gallery .container .row:nth-child(1){
+         top: 3%;
+         height: 53%;
+     } */
+    .gallery .container .row .gallery-part2 .gallery-card{
+        width: 80%;
+    }
+    .gallery .container .row .about-image{
+        width: 80%;
+    }
+    .gallery .container .row p{
+        width: 100%;
+        padding-bottom: 0;
+        font-size: 15px;
+    }
+
+    /* =================================footer=============================== */
+    footer .footertop .container .foot-part2 .foot-card .b2 #ply a{
+        padding: 4px 36px;
+        text-align: left;
+    }
+}
